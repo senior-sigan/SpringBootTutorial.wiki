@@ -84,6 +84,6 @@ public class DatabaseConfig {
 
 ### Полезно почитать
 
-[Документация flyway](http://flywaydb.org/documentation/)
-[Версионная миграция структуры базы данных: основные подходы](http://habrahabr.ru/post/121265/)
-[Spring референс](http://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-initialization.html)
+- [Документация flyway](http://flywaydb.org/documentation/)
+- [Версионная миграция структуры базы данных: основные подходы](http://habrahabr.ru/post/121265/)
+- [Spring референс](http://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-initialization.html)
